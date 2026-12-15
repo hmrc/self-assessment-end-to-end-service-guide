@@ -4,11 +4,6 @@ weight: 1
 description: Software developers, designers, product owners or business analysts. Integrate your software with HMRC's Self Assessment APIs.
 ---
 
-# Self Assessment end-to-end service guide
-
-Version 1.0 issued 9 May 2019
-***
-
 This guide explains how you can integrate your software with our APIs to help complete and submit
 [Self Assessment](https://www.gov.uk/self-assessment-tax-returns) returns.
 It shows how the APIs fit into various end-to-end user journeys.
